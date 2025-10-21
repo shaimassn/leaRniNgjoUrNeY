@@ -60,7 +60,7 @@ struct Fireicon: View {
                     .overlay(
                         Circle().stroke(Color.orange .opacity(0.3),lineWidth: 1)
                     )
-            Image(systemName: "fire")
+            Image(systemName: "flame.fill")
                 .resizable()
                 .scaledToFit()
                 .foregroundColor(.white.opacity(0.9))
@@ -130,7 +130,7 @@ struct OnboardingView: View {
                         .cornerRadius(25)
                 }.padding(.horizontal) .padding(.bottom, 30)
                 
-                
+            }
             }
         }
     }
@@ -149,4 +149,4 @@ struct OnboardingView: View {
     #Preview {
         ContentView()
     }
-}
+
